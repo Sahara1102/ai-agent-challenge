@@ -1,1 +1,5 @@
-# requirements placeholder
+pandas>=1.4
+pdfplumber>=0.7
+pytest>=7.0
+click>=8.0
+
